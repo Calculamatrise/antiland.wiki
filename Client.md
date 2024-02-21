@@ -27,7 +27,7 @@ Search for, cache, and perform actions on stickers
 ### .user
 User that the client is logged in as
 
-**Type: ?[User](https://github.com/Calculamatrise/antiland/wiki/User)**
+**Type: ?[ClientUser](https://github.com/Calculamatrise/antiland/wiki/ClientUser)**
 
 ### .users
 Search for, cache, and perform actions on users
