@@ -45,7 +45,7 @@ Search for, cache, and perform actions on direct messages.
 **Type**: **[MessageManager](https://github.com/Calculamatrise/antiland/wiki/MessageManager)**
 
 ### .referrerId • *readonly*
-Search for, cache, and perform actions on direct messages.
+Referrer ID if applicable.
 
 **Type**: **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
 
