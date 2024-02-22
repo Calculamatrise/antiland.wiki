@@ -22,7 +22,7 @@ Fetch a user profile.
 ### .getBanInfo(options?)
 Check if a user has blocked the client? Unsure what this does.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/object)>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/object)?>
 
 ### .fetchDM(userId, options?)
 Fetch an active or inactive private DM with a user.
