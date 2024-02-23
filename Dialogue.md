@@ -1,4 +1,4 @@
-The message object.
+The dialogue object.
 
 **extends** [BaseStructure](BaseStructure)
 
