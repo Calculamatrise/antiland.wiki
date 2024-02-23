@@ -1,12 +1,8 @@
 The base for all managers.
 
 ## Properties
-### .cache
+### .cache : [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
 Map of cached items.
 
-**Type**: [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
-
-### .client • *readonly*
+### .client : [Client](https://github.com/Calculamatrise/antiland/wiki/Client) • *readonly*
 An instance of the client.
-
-**Type**: [Client](https://github.com/Calculamatrise/antiland/wiki/Client)
