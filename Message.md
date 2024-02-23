@@ -1,4 +1,4 @@
-The client account which has been authenticated.
+The message object.
 
 **extends** [BaseStructure](BaseStructure)
 
