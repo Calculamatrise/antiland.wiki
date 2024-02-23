@@ -2,101 +2,61 @@ The base structure for user objects.
 
 **extends** [BaseStructure](BaseStructure)
 
-
 ## Properties
-### .activity
+### .activity : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 The current presence of the user.
 
-**Type**: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-
-### .age
+### .age : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
 Age of the user.
 
-**Type**: [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
-
-### .blocked • *readonly*
+### .blocked : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean) • *readonly*
 Whether the user has blocked the client user.
 
-**Type**: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
-
-### .displayName
+### .displayName : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
 User display name. (includes emoji for sex)
 
-**Type**: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
-
-### .dmChannel • *readonly*
+### .dmChannel : [Dialogue](Dialogue) • *readonly*
 Whether the user has blocked the client user.
 
-**Type**: [Dialogue](Dialogue)
-
-### .friends
+### .friends : [FriendManager](FriendManager)
 Search for, cache, and perform actions on friends.
 
-**Type**: [FriendManager](FriendManager)
-
-### .gender
+### .gender : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
 Gender of the user.
 
-**Type**: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
-
-### .humanLink • *readonly*
+### .humanLink : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string) • *readonly*
 Whether the user has blocked the client user.
 
-**Type**: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
-
-### .isAdmin • *readonly*
+### .isAdmin : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean) • *readonly*
 Whether the user is an app moderator.
 
-**Type**: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
-
-### .isInPrison • *readonly*
+### .isInPrison : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean) • *readonly*
 Whether the user is jailed.
 
-**Type**: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
-
-### .isVIP
+### .isVIP : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
 Whether the user has super-powers?
 
-**Type**: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
-
-### .karma
+### .karma : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
 Amount of karma for the user.
 
-**Type**: [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
-
-### .minKarma
+### .minKarma : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
 The minimum amount of karma required to DM the user.
 
-**Type**: [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
-
-### .username
+### .username : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 The lowercase display name without the emoji for sex.
 
-**Type**: [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)
-
-
 ## Methods
-### .avatarURL()
+### .avatarURL() : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
 The avatar URL for the user.
 
-**Returns**: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string)
-
-### .checkRating(options?)
+### .checkRating(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)>
 Check the rating for a user profile.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)>
-
-### .createDM()
+### .createDM() : : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
 Create a private DM with a user.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
-
-### .fetchDM(options?)
+### .fetchDM(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
 Fetch or create a DM with a user.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
-
-### .send(content|options?)
+### .send(content|options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Send a message to a user.
-
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
