@@ -4,159 +4,160 @@ The client account which has been authenticated.
 
 
 ## Properties
-### .accentColor
+### .accentColor : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 The accent colour of the client user.
 
-**Type**: **[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)**
-
-### .blockedBy
+### .blockedBy : [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)<[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>
 A list of users that have blocked the client user.
 
-**Type**: **[Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)**<**[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**>
-
-### .channelId
+### .channelId : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 The ID of the private channel for the client user.
 
-**Type**: **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
-### .contacts
+### .contacts : [ContactManager](https://github.com/Calculamatrise/antiland/wiki/ContactManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
 Search for, cache, and perform actions on contacts.
 
-**Type**: **[ContactManager](https://github.com/Calculamatrise/antiland/wiki/ContactManager)**
-
-### .favorites
+### .favorites : [FavoriteManager](https://github.com/Calculamatrise/antiland/wiki/FavoriteManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
 Search for, cache, and perform actions on favourites.
 
-**Type**: **[FavoriteManager](https://github.com/Calculamatrise/antiland/wiki/FavoriteManager)**
-
-### .friends
+### .friends : [ClientFriendManager](https://github.com/Calculamatrise/antiland/wiki/ClientFriendManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
 Search for, cache, and perform actions on friends.
 
-**Type**: **[ClientFriendManager](https://github.com/Calculamatrise/antiland/wiki/ClientFriendManager)**
-
-### .hexAccentColor
+### .hexAccentColor : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 Client user accent colour hex value.
 
-**Type**: **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
-### .messages
+### .messages : [MessageManager](https://github.com/Calculamatrise/antiland/wiki/MessageManager)<id, [Message](https://github.com/Calculamatrise/antiland/wiki/Message)>
 Search for, cache, and perform actions on direct messages.
 
-**Type**: **[MessageManager](https://github.com/Calculamatrise/antiland/wiki/MessageManager)**
-
-### .referrerId • *readonly*
+### .referrerId : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) • *readonly*
 Referrer ID if applicable.
 
-**Type**: **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
-### .stickers
+### .stickers : [ClientStickerManager](https://github.com/Calculamatrise/antiland/wiki/ClientStickerManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Search for, cache, and perform actions on purchased/owned sticker packs.
 
-**Type**: **[ClientStickerManager](https://github.com/Calculamatrise/antiland/wiki/ClientStickerManager)**
-
-### .tasks
+### .tasks : [TaskManager](https://github.com/Calculamatrise/antiland/wiki/TaskManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Search for, cache, and perform actions on direct messages.
 
-**Type**: **[TaskManager](https://github.com/Calculamatrise/antiland/wiki/TaskManager)**
-
 ## Methods
-### .fetchContentSettings(options?)
+### .fetchContentSettings(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Account based content preferences.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-
-### .fetchSecuritySettings(options?)
+### .fetchSecuritySettings(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Account based security settings.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .fetchVisitors(options?)
+### .fetchVisitors(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Fetch recent profile visitors. (costs 25K)
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .generateToken()
+### .generateToken() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<*unknown*\>
 Unsure what this does.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**\<unknown\>
-
-### .getHumanLink(options?)
+### .getHumanLink(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Get the client user vanity URL.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .purchaseSuperPowers()
+### .purchaseSuperPowers() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
 Purchase a one month super power trial. (costs 10000K)
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)**>
-
-### .setAccessories(accessories)
+### .setAccessories(accessories) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
 Set avatar accessories.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)**>
+| Name | Type | Optional |
+| ---- | ---- | -------- |
+| accessories | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) \| [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) | No |
 
-### .setAvatar(avatarId)
+### .setAvatar(avatarId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set avatar.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| avatarId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
-### .setGenderAndAge(options?)
+### .setGenderAndAge(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set sex and age. (age can only be modified once per month)
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name    | Type                                                                                              | Optional |
+| ------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .setInterestAndLanguage(options?)
+### .setInterestAndLanguage(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set interest(s) and language.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .setMood(moodId)
+### .setMood(moodId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set interest(s) and language.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name   | Type                                                                                              | Optional |
+| ------ | ------------------------------------------------------------------------------------------------- | -------- |
+| moodId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
-### .setPassword(password)
+### .setPassword(password) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set user password.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| password | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
-### .setSecuritySettings(options?)
+### .setSecuritySettings(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set security settings.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options  | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .setSuperPowers(options?)
+### .setSuperPowers(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Configurate super-powers.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options  | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .setUserData(options?)
+### .setUserData(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Set user data.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options  | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .softDelete()
+### .softDelete() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<*unknown*\>
 Schedule account for deletion? Unsure what this does, use it at your own risk.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
-
-### .update(options?)
+### .update(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Update user data.
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| options  | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .updatePrivateChannel(rollback?)
+### .updatePrivateChannel(rollback?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
 Update private channel ID. (rollback uses user ID)
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)**>
+| Name     | Type                                                                                                | Optional |
+| -------- | --------------------------------------------------------------------------------------------------- | -------- |
+| rollback | [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | No       |
 
-### .setHumanLink(vanity)
+### .setHumanLink(vanity) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Set the vanity URL for your profile. (requires approval)
 
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
+| Name     | Type                                                                                              | Optional |
+| -------- | ------------------------------------------------------------------------------------------------- | -------- |
+| vanity   | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
-### .unsetHumanLink(vanity)
+### .unsetHumanLink() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Unset the vanity URL for your profile.
-
-**Returns**: **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)**<**[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)**>
