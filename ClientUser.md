@@ -1,6 +1,6 @@
 The client account which has been authenticated.
 
-**extends** [User](https://github.com/Calculamatrise/antiland/wiki/User)
+**extends** [User](User)
 
 
 ## Properties
@@ -13,28 +13,28 @@ A list of users that have blocked the client user.
 ### .channelId : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 The ID of the private channel for the client user.
 
-### .contacts : [ContactManager](https://github.com/Calculamatrise/antiland/wiki/ContactManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
+### .contacts : [ContactManager](ContactManager)<id, [User](User)>
 Search for, cache, and perform actions on contacts.
 
-### .favorites : [FavoriteManager](https://github.com/Calculamatrise/antiland/wiki/FavoriteManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
+### .favorites : [FavoriteManager](FavoriteManager)<id, [User](User)>
 Search for, cache, and perform actions on favourites.
 
-### .friends : [ClientFriendManager](https://github.com/Calculamatrise/antiland/wiki/ClientFriendManager)<id, [User](https://github.com/Calculamatrise/antiland/wiki/User)>
+### .friends : [ClientFriendManager](ClientFriendManager)<id, [User](User)>
 Search for, cache, and perform actions on friends.
 
 ### .hexAccentColor : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 Client user accent colour hex value.
 
-### .messages : [MessageManager](https://github.com/Calculamatrise/antiland/wiki/MessageManager)<id, [Message](https://github.com/Calculamatrise/antiland/wiki/Message)>
+### .messages : [MessageManager](MessageManager)<id, [Message](Message)>
 Search for, cache, and perform actions on direct messages.
 
 ### .referrerId : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) • *readonly*
 Referrer ID if applicable.
 
-### .stickers : [ClientStickerManager](https://github.com/Calculamatrise/antiland/wiki/ClientStickerManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
+### .stickers : [ClientStickerManager](ClientStickerManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Search for, cache, and perform actions on purchased/owned sticker packs.
 
-### .tasks : [TaskManager](https://github.com/Calculamatrise/antiland/wiki/TaskManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
+### .tasks : [TaskManager](TaskManager)<id, [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Search for, cache, and perform actions on direct messages.
 
 ## Methods
