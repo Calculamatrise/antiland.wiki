@@ -1,6 +1,6 @@
 The client account which has been authenticated.
 
-**extends** [BaseStructure](/Calculamatrise/antiland/wiki/BaseStructure)
+**extends** [BaseStructure](BaseStructure)
 
 ## Properties
 ### .author : [User](User)
@@ -12,7 +12,7 @@ The content of the message.
 ### .deletable : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) • *readonly*
 Whether this message can be deleted by the client user.
 
-### .dialogue : [Dialogue](../Dialogue) | null • *readonly*
+### .dialogue : [Dialogue](Dialogue) | null • *readonly*
 The channel in which the message was sent.
 
 ### .dialogueId : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
@@ -57,7 +57,7 @@ Reply to the message.
 
 | Name    | Type                                                                                              | Optional |
 | ------- | ------------------------------------------------------------------------------------------------- | -------- |
-| content | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Yes      |
+| content | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
 ### .translate() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?>
 Translate the message.
