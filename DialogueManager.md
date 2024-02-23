@@ -61,7 +61,7 @@ Send any sticker as an image file.
 | options    | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
 ### .sendLove(messageId, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[User](User)>
-Send love to the author of the message for their kind words. (costs 1K)
+Send love to the author of the message for their kind words. (costs 1₭)
 
 | Name       | Type                                                                                              | Optional |
 | ---------- | ------------------------------------------------------------------------------------------------- | -------- |
