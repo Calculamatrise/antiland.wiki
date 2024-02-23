@@ -1,25 +1,25 @@
 The main hub for interacting with the AntiLand API, and the starting point for any bot.
 
-**extends** [BaseClient](https://github.com/Calculamatrise/antiland/wiki/BaseClient)
+**extends** [BaseClient](BaseClient)
 
 
 ## Properties
-### .calls : [CallManager](https://github.com/Calculamatrise/antiland/wiki/CallManager)
+### .calls : [CallManager](CallManager)
 Manage all calls
 
-### .dialogues : [DialogueManager](https://github.com/Calculamatrise/antiland/wiki/DialogueManager)
+### .dialogues : [DialogueManager](DialogueManager)
 Search for, cache, and perform actions on dialogues
 
-### .groups : [GroupManager](https://github.com/Calculamatrise/antiland/wiki/GroupManager)
+### .groups : [GroupManager](GroupManager)
 Search for, cache, and perform actions on groups
 
-### .stickers : [StickerManager](https://github.com/Calculamatrise/antiland/wiki/StickerManager)
+### .stickers : [StickerManager](StickerManager)
 Search for, cache, and perform actions on stickers
 
-### .user : ?[ClientUser](https://github.com/Calculamatrise/antiland/wiki/ClientUser)
+### .user : ?[ClientUser](ClientUser)
 User that the client is logged in as
 
-### .users : [UserManager](https://github.com/Calculamatrise/antiland/wiki/UserManager)
+### .users : [UserManager](UserManager)
 Search for, cache, and perform actions on users
 
 ## Methods
