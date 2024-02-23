@@ -2,36 +2,33 @@ The base class for all clients.
 
 **extends** [EventEmitter](https://nodejs.org/dist/latest/docs/api/events.html#events_class_eventemitter)
 
+## Constructor
+### constructor(options?)
+| Name    | Type                                                                           | Optional |
+| ------- | ------------------------------------------------------------------------------ | -------- |
+| options | [ClientOptions](https://github.com/Calculamatrise/antiland/wiki/ClientOptions) | Yes      |
 
 ## Properties
-### .options
+### .options : [ClientOptions](https://github.com/Calculamatrise/antiland/wiki/ClientOptions)
 The options the client was instantiated with
 
-**Type: [ClientOptions](https://github.com/Calculamatrise/antiland/wiki/ClientOptions)**
-
 ## Methods
-
-### .destroy()
+### .destroy() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)>
 Destroys all assets used by the base client.
 
-**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
-
-### .login(token: string | { username: string, password: string })
+### .login(token: string | { username: string, password: string }) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)>
 Logs into the application through the client.
 
-**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
+| Name    | Type                                                                                              | Optional |
+| ------- | ------------------------------------------------------------------------------------------------- | -------- |
+| token   | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Yes      |
+| options | [LoginOptions](https://github.com/Calculamatrise/antiland/wiki/LoginOptions)                      | Yes      |
 
-### .reconnect()
+### .reconnect() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)>
 Reconnect the client.
 
-**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
-
-### .subscribe()
+### .subscribe() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)>
 Subscribe to events from a channel.
 
-**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
-
-### .unsubscribe()
+### .unsubscribe() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)>
 Unsubscribe from events from a channel.
-
-**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
