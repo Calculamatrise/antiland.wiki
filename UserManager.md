@@ -2,7 +2,6 @@ The manager for any and all, cached or uncached, users.
 
 **extends** [BaseManager](BaseManager)
 
-
 ## Methods
 ### .checkPrivateBlocked(userId, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)>
 Whether you have been blocked in a private chat with the user.
@@ -34,7 +33,7 @@ Fetch an active or inactive private DM with a user.
 | options | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
 ### .random(lastUsers, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
-Start a private chat with a random user.
+Find a random user profile.
 
 | Name      | Type                                                                                              | Optional |
 | --------- | ------------------------------------------------------------------------------------------------- | -------- |
