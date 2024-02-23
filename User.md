@@ -1,6 +1,6 @@
 The base structure for user objects.
 
-**extends** [BaseStructure](https://github.com/Calculamatrise/antiland/wiki/BaseStructure)
+**extends** [BaseStructure](BaseStructure)
 
 
 ## Properties
@@ -27,12 +27,12 @@ User display name. (includes emoji for sex)
 ### .dmChannel • *readonly*
 Whether the user has blocked the client user.
 
-**Type**: [Dialogue](https://github.com/Calculamatrise/antiland/wiki/Dialogue)
+**Type**: [Dialogue](Dialogue)
 
 ### .friends
 Search for, cache, and perform actions on friends.
 
-**Type**: [FriendManager](https://github.com/Calculamatrise/antiland/wiki/FriendManager)
+**Type**: [FriendManager](FriendManager)
 
 ### .gender
 Gender of the user.
@@ -89,12 +89,12 @@ Check the rating for a user profile.
 ### .createDM()
 Create a private DM with a user.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](https://github.com/Calculamatrise/antiland/wiki/Dialogue)>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
 
 ### .fetchDM(options?)
 Fetch or create a DM with a user.
 
-**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](https://github.com/Calculamatrise/antiland/wiki/Dialogue)>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
 
 ### .send(content|options?)
 Send a message to a user.
