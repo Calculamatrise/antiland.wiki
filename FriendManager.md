@@ -1,4 +1,4 @@
-The manager for any and all, cached or uncached, favourited chats.
+The manager for any and all, cached or uncached, friends.
 
 **extends** [BaseManager](BaseManager)
 
