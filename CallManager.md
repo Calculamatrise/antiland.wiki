@@ -6,6 +6,9 @@ The manager for any and all, cached or uncached, incoming and outgoing calls.
 ### .incoming : [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 Responsible for caching incoming calls.
 
+### .outgoing : [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+Responsible for caching outgoing calls.
+
 ## Methods
 ### .accept(callerId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Call](Call)>
 Accept an incoming call.
