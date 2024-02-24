@@ -10,7 +10,7 @@ Responsible for caching incoming calls.
 Responsible for caching outgoing calls.
 
 ## Methods
-### .accept(callerId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Call](Call)>
+### .accept(callerId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[CallRoom](CallRoom)>
 Accept an incoming call.
 
 | Name     | Type                                                                                              | Optional |
@@ -40,7 +40,7 @@ Reject an incoming call.
 | -------- | ------------------------------------------------------------------------------------------------- | -------- |
 | callerId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
 
-### .start(userId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Call](Call)>
+### .start(userId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[CallRoom](CallRoom)>
 Start a private call with another user.
 
 | Name   | Type                                                                                              | Optional |
