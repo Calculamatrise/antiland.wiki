@@ -3,7 +3,7 @@ The manager for any and all, cached or uncached, group member bans.
 **extends** [BaseManager](BaseManager)
 
 ## Methods
-### .add(userId, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
+### .add(userId, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Ban a user from the chat.
 
 | Name    | Type                                                                                              | Optional |
