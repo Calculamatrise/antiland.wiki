@@ -3,6 +3,13 @@ The manager for any and all, cached or uncached, dialogues.
 **extends** [BaseManager](BaseManager)
 
 ## Methods
+### .block(dialogueId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+Block a chat. (unsure whether this works)
+
+| Name       | Type                                                                                              | Optional |
+| ---------- | ------------------------------------------------------------------------------------------------- | -------- |
+| dialogueId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
+
 ### .editMessage(messageId, content) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
 Edit an existing message.
 
