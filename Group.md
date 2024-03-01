@@ -31,13 +31,6 @@ The member manager for this group.
 Search for, cache, and perform actions on friends.
 
 ## Methods
-### .addModerator(userId) : [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
-Add a member as a moderator.
-
-| Name   | Type                                                                                              | Optional |
-| ------ | ------------------------------------------------------------------------------------------------- | -------- |
-| userId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
-
 ### .edit(options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number)>
 Edit the details of this group chat. (requires you to be the founder)
 
@@ -45,12 +38,8 @@ Edit the details of this group chat. (requires you to be the founder)
 | ------- | ------------------------------------------------------------------------------------------------- | -------- |
 | options | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
-### .removeModerator(userId) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Dialogue](Dialogue)>
-Remove a member from your list of moderators.
-
-| Name   | Type                                                                                              | Optional |
-| ------ | ------------------------------------------------------------------------------------------------- | -------- |
-| userId | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
+### .join() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>
+Join this dialogue.
 
 ### .resetSpamReport() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<*unknown*\>
 Not sure what this does.
