@@ -15,3 +15,11 @@ The date at which the object was last updated.
 
 ### .updatedTimestamp : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | null • *readonly*
 The timestamp for when the object was last updated.
+
+## Methods
+### .fetch(force?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)>
+Fetch this object.
+
+| Name  | Type                                                                                                | Optional |
+| ----- | --------------------------------------------------------------------------------------------------- | -------- |
+| force | [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | Yes      |
