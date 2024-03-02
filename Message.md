@@ -21,6 +21,9 @@ The ID of the channel in which the message was sent.
 ### .edits : [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) | null • *readonly*
 A list of previous versions of the message content.
 
+### .lovers : [LoverManager](LoverManager)
+The cache manager for users that loved this message.
+
 ### .originalContent : [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 The original text content of the message.
 
@@ -40,14 +43,6 @@ Edit the message.
 | Name    | Type                                                                                              | Optional |
 | ------- | ------------------------------------------------------------------------------------------------- | -------- |
 | content | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
-
-### .fetchLovers(id, options?) : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>
-Fetch users who loved the message.
-
-| Name    | Type                                                                                              | Optional |
-| ------- | ------------------------------------------------------------------------------------------------- | -------- |
-| id      | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | No       |
-| options | [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | Yes      |
 
 ### .like() : [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?>
 Send love to the message author for the message.
